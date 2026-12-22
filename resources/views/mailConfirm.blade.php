@@ -6,6 +6,9 @@
 </head>
 <body>
     <div style="background-color:white; color: black; font-size: 16px; font-family:'Times New Roman', Times, serif; ">
+        <p>
+            <img src="{{ $message->embed(public_path('assets/icons/DPS_new.png')) }}" alt="Deerwalk Pokhara School" style="width:220px; height:auto;">
+        </p>
         <p>Greetings from Deerwalk Pokhara School,</p>
         <p>
             Thank you for submitting your application! Our admissions team will reach out to you soon to guide you through the next steps.<br/>
@@ -16,11 +19,10 @@
             Admin Manager | Admin Department
         </p>
         <p>Best regards,<br>Deerwalk Pokhara School</p>
-        {{-- <img src="{{$message->embed(public_path('assets/icons/DPS_new.png'))}}" alt="DPS Logo" style="width:180px; height:60px; object-fit:contain;"> --}}
         <p>--</p>
-        <p>Pokhara School, Pokhara, Nepal. <br>
-        <span style="color:lightgreen">Contact:</span> 061589171, 061586045 <br>
-        <a href="https://dps.deerwalk.edu.np/">dps.deerwalk.edu.np</a></p>
+        <p>Deerwalk Pokhara School, Pokhara-10, Ramghat, Kaski, Nepal. <br>
+        <span style="color:#21AA8C">Contact:</span> 061589171, 061586045 <br>
+        <a href="https://deerwalk.edu.np/pokhara-school">deerwalk.edu.np/pokhara-school</a></p>
     </div>
 </body>
 </html>

@@ -32,7 +32,7 @@
 <body class=" min-h-screen ">
     <div class="container mx-auto items-center">
         <div class="m-10 flex flex-col gap-5 text-center items-center">
-            <img src="{{ asset('assets/icons/DPS_new.png') }}" alt="Deerwalk Pokhara School" class="w-full max-w-sm h-auto"/>
+            <!-- <img src="{{ asset('assets/icons/DPS_new.png') }}" alt="Deerwalk Pokhara School" class="w-full max-w-sm h-auto"/> -->
             <p class="lg:text-5xl md:text-3xl text-2xl text-[#21AA8C] font-bold">
                 ADMISSION FORM
             </p>

@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Form</title>
+    <title>Admission Form | Deerwalk Pokhara School</title>
+    <link rel="icon" href="{{ asset('favicon.ico') }}">
     <style>
         .active {
             font-weight: bold;
@@ -30,9 +31,13 @@
 
 <body class=" min-h-screen ">
     <div class="container mx-auto items-center">
-        <div class="m-10 flex flex-col gap-5 text-center">
+        <div class="m-10 flex flex-col gap-5 text-center items-center">
+            <img src="{{ asset('assets/icons/DPS_new.png') }}" alt="Deerwalk Pokhara School" class="w-full max-w-sm h-auto"/>
             <p class="lg:text-5xl md:text-3xl text-2xl text-[#21AA8C] font-bold">
                 ADMISSION FORM
+            </p>
+            <p class="text-gray-600 md:block hidden">
+                Deerwalk Pokhara School
             </p>
             <p class="text-gray-600 md:block hidden">
                 Please fill in the form below to apply for admission. All fields marked with an asterisk (*) are mandatory.

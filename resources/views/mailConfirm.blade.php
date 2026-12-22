@@ -18,9 +18,9 @@
         <p>Best regards,<br>Deerwalk Pokhara School</p>
         {{-- <img src="{{$message->embed(public_path('assets/icons/DPS_new.png'))}}" alt="DPS Logo" style="width:180px; height:60px; object-fit:contain;"> --}}
         <p>--</p>
-        <p>Pokhara School, Pokhara, Nepal. <br>
+        <p>Deerwalk Pokhara School, Pokhara-10, Ramghat, Kaski, Nepal. <br>
         <span style="color:lightgreen">Contact:</span> 061589171, 061586045 <br>
-        <a href="https://dps.deerwalk.edu.np/">dps.deerwalk.edu.np</a></p>
+        <a href="https://deerwalk.edu.np/pokhara-school">deerwalk.edu.np/pokhara-school</a></p>
     </div>
 </body>
 </html>

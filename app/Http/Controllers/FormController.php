@@ -64,7 +64,7 @@ class FormController extends Controller
     {
         try {
 
-            $toEmail = "tej.kafle@pokhara.deerwalk.edu.np";
+            $toEmail = ["tej.kafle@pokhara.deerwalk.edu.np","aakash.giri@pokhara.deerwalk.edu.np"];
             $ccEmail = [];
 
             // $toEmail = "suyash.adhikari@deerwalk.edu.np";
